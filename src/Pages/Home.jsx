@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
 
-import Navbar from "../components/Navbar"
-import SearchBar from "../components/SearchBar"
-import MovieCard from "../components/MovieCard"
+import Navbar from "../Components/Navbar"
+import SearchBar from "../Components/SearchBar"
+import MovieCard from "../Components/MovieCard"
 
 function Home() {
 
